@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-R6a9ISR6xSxs9h1k09Zdt89bmrtV4p02kG+cEvqTw70=' 'sha256-sPdVf6ry0n3HAaIc6CRt7ke1Kictzg+GdA3/H7OE2KQ='; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-R6a9ISR6xSxs9h1k09Zdt89bmrtV4p02kG+cEvqTw70=' 'sha256-MtzGaBqyGmEY9bq71B00UKghDFgIIdonP3+cC7+gs64='; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
 <meta name="robots" content="noindex" />
 <script>(function () {
   'use strict';
@@ -167,7 +167,7 @@
     note.id = 'demo-note';
     note.setAttribute('role', 'status');
     document.body.appendChild(note);
-    document.getElementById('demo-reset').addEventListener('click', function () { location.reload(); });
+    document.getElementById('demo-reset').addEventListener('click', function () { location.href = location.pathname + location.search; });
     seed();
   }
 
